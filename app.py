@@ -6,7 +6,7 @@ from datetime import timedelta
 from sklearn.ensemble import IsolationForest
 from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
-st.set_page_config(page_title="TransportOps IQ", page_icon="🚌", layout="wide")
+st.set_page_config(page_title="Transport Dashboard", page_icon="🚌", layout="wide")
 
 @st.cache_data
 def load(path: str):
@@ -17,8 +17,8 @@ def load(path: str):
 
 df = load("sample_data_transport.csv")
 
-st.title("🚌 TransportOps IQ")
-st.caption("Advanced Streamlit dashboard (fictional data)")
+st.title("🚌 Transport Operational Dashboard")
+st.caption("Advanced dashboard (fictional data) made by Ahmed Gbadamassi")
 
 min_d, max_d = df["date"].min(), df["date"].max()
 default_start = max_d - timedelta(days=14)
